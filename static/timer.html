@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interval Timer</title>
+    <meta name="description" content="Customizable workout timer with URL-based sharing">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/timer.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1>Interval Timer</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="audio.html" class="nav-link">Audio</a></li>
+                <li><a href="timer.html" class="nav-link active">Timer</a></li>
+                <li><button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="timer-section">
+            <div class="container">
+                <div class="timer-tabs">
+                    <button class="timer-tab active" data-tab="configure">Configure</button>
+                    <button class="timer-tab" data-tab="running">Timer</button>
+                </div>
+                <div class="timer-tab-panel active" id="tab-configure">
+                    <div class="timer-warning" id="timer-warning" hidden></div>
+                    <div id="interval-table" class="interval-table"></div>
+                    <div class="interval-actions">
+                        <button class="btn btn-secondary" id="add-interval">Add Interval</button>
+                    </div>
+                    <div class="timer-rounds">
+                        <label for="rounds-input">Rounds:</label>
+                        <input type="number" id="rounds-input" class="interval-input interval-input-number" min="1" value="1">
+                    </div>
+                    <div class="timer-errors" id="timer-errors"></div>
+                    <div class="timer-config-actions">
+                        <button class="btn btn-primary" id="start-timer">Start Timer</button>
+                        <button class="btn btn-secondary" id="copy-link">Copy Link</button>
+                        <span class="copy-confirmation" id="copy-confirmation"></span>
+                    </div>
+                </div>
+                <div class="timer-tab-panel" id="tab-running">
+                    <div class="timer-running">
+                        <div class="timer-display">
+                            <div class="timer-interval-name" id="current-interval-name"></div>
+                            <div class="timer-countdown" id="countdown-display">00:00</div>
+                            <div class="timer-round-indicator" id="round-indicator"></div>
+                        </div>
+                        <div class="timer-controls" id="timer-controls">
+                            <button class="btn btn-primary" id="btn-pause">Pause</button>
+                            <button class="btn btn-secondary" id="btn-skip">Skip</button>
+                            <button class="btn btn-secondary" id="btn-restart">Restart</button>
+                            <button class="btn btn-secondary" id="btn-presentation">Fullscreen</button>
+                            <button class="btn btn-secondary" id="btn-stop">Stop</button>
+                        </div>
+                        <div class="timer-upcoming" id="upcoming-intervals"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="presentation-overlay" id="presentation-overlay">
+            <button class="presentation-exit-btn" id="presentation-exit">Exit</button>
+            <div class="presentation-layout">
+                <div class="presentation-content">
+                    <div class="presentation-interval-name" id="presentation-interval-name"></div>
+                    <div class="presentation-countdown" id="presentation-countdown"></div>
+                    <div class="presentation-round" id="presentation-round"></div>
+                </div>
+                <div class="presentation-sidebar">
+                    <h3 class="presentation-sidebar-heading">Up Next</h3>
+                    <div class="presentation-upcoming" id="presentation-upcoming"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Audio Player</p>
+        </div>
+    </footer>
+
+    <script type="module" src="js/timer.js"></script>
+</body>
+</html>

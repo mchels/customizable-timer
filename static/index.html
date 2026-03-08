@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Player</title>
+    <meta name="description" content="Audio player with progress tracking">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1>Audio Player</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="audio.html" class="nav-link">Audio</a></li>
+                <li><a href="timer.html" class="nav-link">Timer</a></li>
+                <li><button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <div class="hero-content">
+                <h2 class="hero-title">Audio Player</h2>
+                <p class="hero-description">
+                    Paste a json of mp3s to get links to players that save progress in localstorage.
+                </p>
+                <div class="json-input-section">
+                    <textarea id="json-input" class="json-input" placeholder='Paste your mp3-links.json here, e.g.:
+{
+  "48dafdee-24d8-40f0-8582-d3a4f0c8a9a5": {
+    "url": "https://example.com/audio.mp3",
+    "title": "Example Track",
+    "description": "Optional description of the track"
+  }
+}'></textarea>
+                    <button id="generate-links" class="btn btn-primary">Generate Player Links</button>
+                    <div id="error-message" class="error-message" style="display: none;"></div>
+                </div>
+                <div id="generated-links" class="generated-links" style="display: none;">
+                    <h3>Generated Player Links</h3>
+                    <div id="links-list" class="links-list"></div>
+                </div>
+                <div class="hero-actions">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Audio Player</p>
+        </div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

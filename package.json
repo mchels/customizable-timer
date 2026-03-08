@@ -1,0 +1,33 @@
+{
+  "name": "ts-template",
+  "version": "1.0.0",
+  "description": "A simple static TypeScript site template",
+  "type": "module",
+  "scripts": {
+    "build:ts": "tsc",
+    "test": "vitest run",
+    "test:cucumber": "TS_NODE_PROJECT=tsconfig.cucumber.json NODE_OPTIONS='--loader ts-node/esm' npx cucumber-js --config cucumber.cjs",
+    "test:watch": "vitest",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "typescript",
+    "static",
+    "template"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^20.0.0",
+    "@vitest/ui": "^1.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^12.7.0",
+    "@types/pako": "^2.0.4",
+    "pako": "^2.1.0",
+    "ts-node": "^10.9.2"
+  }
+}

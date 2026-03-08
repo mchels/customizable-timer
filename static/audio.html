@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Library</title>
+    <meta name="description" content="Browse and play audio tracks">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1>Audio Player</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="audio.html" class="nav-link active">Audio</a></li>
+                <li><a href="timer.html" class="nav-link">Timer</a></li>
+                <li><button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="audio-section">
+            <div class="container">
+                <h2>Audio Library</h2>
+                <div id="audio-list" class="audio-list">
+                    <p class="loading">Loading audio tracks...</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Audio Player</p>
+        </div>
+    </footer>
+
+    <script type="module" src="js/audioList.js"></script>
+</body>
+</html>
