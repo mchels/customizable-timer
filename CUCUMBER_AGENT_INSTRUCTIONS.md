@@ -2,6 +2,8 @@
 
 > **Language**: JavaScript / TypeScript only (cucumber-js). All code examples use CommonJS or ESM as noted.
 
+This reference is distilled from material on [cucumber.io](https://cucumber.io/).
+
 ---
 
 ## Quick Reference Cheat Sheet
